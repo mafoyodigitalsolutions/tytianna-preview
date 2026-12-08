@@ -112,7 +112,7 @@ header.nav {
 
 /* ---------- HERO ---------- */
 .hero {
-  background: url('hero-bg.png') left bottom/contain no-repeat, var(--burgundy);
+  background: url('hero-bg.png') left bottom/cover no-repeat, var(--burgundy);
   color: #fff;
   padding: 0;
   position: relative;
@@ -425,7 +425,7 @@ section { padding: 70px 0; }
 
 /* ---------- About section (with bg image) ---------- */
 #about {
-  background: url('about-bg.png') -120px center/auto 100% no-repeat, var(--burgundy);
+  background: url('about-bg.png') left center/cover no-repeat, var(--burgundy);
   padding: 0;
 }
 #about .about-grid { min-height: 60vh; padding: 60px 0; align-items: center; }
