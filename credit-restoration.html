@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Credit Restoration — Gray Financial Solutions</title>
+<meta name="description" content="A judgment-free path to better credit. Review your report, dispute errors, and build a step-by-step plan." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="hamburger"><span></span><span></span><span></span></div>
+    <a href="index.html" class="brand-logo">
+      <img src="Gray_financial_logo.png" alt="Gray Financial Solutions" style="height:70px; width:auto; display:block;" />
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="mentorship.html">Mentorship</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-interior">
+  <div class="container">
+    <span class="eyebrow-gold" style="color:var(--gold);">CREDIT RESTORATION</span>
+    <h1>Restore Your Credit With A Clear Plan</h1>
+    <p>A judgment-free path to better credit.</p>
+  </div>
+</section>
+
+<section class="section-cream">
+  <div class="container">
+    <div class="taxprep-grid">
+      <div class="taxprep-copy">
+        <span class="eyebrow-gold">HOW IT WORKS</span>
+        <h2 class="left">Review. Dispute.<br/>Rebuild.</h2>
+        <p class="lead">Start with the credit restoration form and intake. We review your report, identify errors, and build a step-by-step plan.</p>
+        <ul class="feature-list">
+          <li>Full 3-bureau credit report review</li>
+          <li>Error identification &amp; dispute letters</li>
+          <li>Step-by-step restoration plan</li>
+          <li>Guidance on building positive credit</li>
+          <li>Ongoing check-ins &amp; accountability</li>
+        </ul>
+      </div>
+      <form class="intake-form" onsubmit="event.preventDefault(); alert('Form will connect to your GHL Credit Restoration intake on publish.');">
+        <h3 class="form-title">Start Credit Restoration</h3>
+        <p class="form-sub">We'll be in touch within 24 – 48 hours.</p>
+        <div class="field-row">
+          <div class="field"><label for="crFn">First Name *</label><input id="crFn" type="text" required /></div>
+          <div class="field"><label for="crLn">Last Name *</label><input id="crLn" type="text" required /></div>
+        </div>
+        <div class="field"><label for="crEmail">Email *</label><input id="crEmail" type="email" required /></div>
+        <div class="field"><label for="crPhone">Phone *</label><input id="crPhone" type="tel" required /></div>
+        <div class="field">
+          <label for="crScore">Approximate Current Credit Score</label>
+          <select id="crScore">
+            <option value="">Choose...</option>
+            <option>Below 500</option><option>500 – 579</option>
+            <option>580 – 669</option><option>670 – 739</option>
+            <option>740+</option><option>I don't know</option>
+          </select>
+        </div>
+        <div class="field"><label for="crGoal">Main Goal</label>
+          <textarea id="crGoal" rows="3" placeholder="e.g., home loan in 12 months, remove collections, build business credit..."></textarea>
+        </div>
+        <div class="field consent"><label><input type="checkbox" required /> I consent to be contacted by Gray Financial Solutions.</label></div>
+        <button type="submit" class="btn">Start Credit Restoration</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-logo"><img src="Gray_financial_logo.png" alt="Gray Financial Solutions" style="height:90px; width:auto; display:block; margin:0 auto;" /></div>
+    <div class="info">
+      Monday – Friday: 10:00 AM – 5:00 PM<br/>
+      <a href="mailto:info@grayfinancialsolutions.org">info@grayfinancialsolutions.org</a><br/>
+      <a href="tel:7088821478">708-882-1478</a>
+    </div>
+    <div class="footer-bottom">2026 Gray Financial Solutions. All Rights Reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Business Filings — Gray Financial Solutions</title>
+<meta name="description" content="LLC, S-Corp, nonprofit, and EIN registration. Start or formalize your business." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="hamburger"><span></span><span></span><span></span></div>
+    <a href="index.html" class="brand-logo">
+      <img src="Gray_financial_logo.png" alt="Gray Financial Solutions" style="height:70px; width:auto; display:block;" />
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="mentorship.html">Mentorship</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-interior">
+  <div class="container">
+    <span class="eyebrow-gold" style="color:var(--gold);">BUSINESS FILINGS</span>
+    <h1>Start Or Formalize Your Business</h1>
+    <p>Entity selection, filing, and onboarding — made simple.</p>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="container">
+    <div class="taxprep-grid">
+      <div class="taxprep-copy">
+        <span class="eyebrow-gold">WHAT WE FILE</span>
+        <h2 class="left">From Idea<br/>To Entity.</h2>
+        <p class="lead">We guide you through entity selection, filing, and onboarding so you can focus on building — not paperwork.</p>
+        <ul class="feature-list">
+          <li>LLC Formation</li>
+          <li>S-Corp / C-Corp Election</li>
+          <li>Nonprofit Setup</li>
+          <li>EIN Registration</li>
+          <li>Client Onboarding &amp; Funnel Setup</li>
+          <li>Operating Agreement Guidance</li>
+        </ul>
+      </div>
+      <form class="intake-form" onsubmit="event.preventDefault(); alert('Form will connect to your GHL Client Intake Form on publish.');">
+        <h3 class="form-title">File Your Business</h3>
+        <p class="form-sub">We'll be in touch within 24 – 48 hours.</p>
+        <div class="field-row">
+          <div class="field"><label for="bfFn">First Name *</label><input id="bfFn" type="text" required /></div>
+          <div class="field"><label for="bfLn">Last Name *</label><input id="bfLn" type="text" required /></div>
+        </div>
+        <div class="field"><label for="bfEmail">Email *</label><input id="bfEmail" type="email" required /></div>
+        <div class="field"><label for="bfPhone">Phone *</label><input id="bfPhone" type="tel" required /></div>
+        <div class="field"><label for="bfName">Business Name (if chosen)</label><input id="bfName" type="text" /></div>
+        <div class="field">
+          <label for="bfEntity">Entity Type *</label>
+          <select id="bfEntity" required>
+            <option value="">Choose...</option>
+            <option>LLC</option><option>S-Corporation</option>
+            <option>C-Corporation</option><option>Nonprofit</option>
+            <option>Not Sure — Please Advise</option>
+          </select>
+        </div>
+        <div class="field"><label for="bfState">State of Formation *</label><input id="bfState" type="text" required placeholder="e.g., Delaware, Illinois..." /></div>
+        <div class="field consent"><label><input type="checkbox" required /> I consent to be contacted by Gray Financial Solutions.</label></div>
+        <button type="submit" class="btn">File My Business</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-logo"><img src="Gray_financial_logo.png" alt="Gray Financial Solutions" style="height:90px; width:auto; display:block; margin:0 auto;" /></div>
+    <div class="info">
+      Monday – Friday: 10:00 AM – 5:00 PM<br/>
+      <a href="mailto:info@grayfinancialsolutions.org">info@grayfinancialsolutions.org</a><br/>
+      <a href="tel:7088821478">708-882-1478</a>
+    </div>
+    <div class="footer-bottom">2026 Gray Financial Solutions. All Rights Reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tax Preparation — Gray Financial Solutions</title>
+<meta name="description" content="New client tax intake and secure document upload. No stress, no guesswork." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="hamburger"><span></span><span></span><span></span></div>
+    <a href="index.html" class="brand-logo">
+      <img src="Gray_financial_logo.png" alt="Gray Financial Solutions" style="height:70px; width:auto; display:block;" />
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="mentorship.html">Mentorship</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-interior">
+  <div class="container">
+    <span class="eyebrow-gold" style="color:var(--gold);">TAX PREPARATION</span>
+    <h1>Tax Preparation Without The Stress</h1>
+    <p>New client intake and secure document upload — done right from your phone.</p>
+  </div>
+</section>
+
+<section class="section-cream" id="tax-prep">
+  <div class="container">
+    <div class="taxprep-grid">
+      <div class="taxprep-copy">
+        <span class="eyebrow-gold">WHAT TO EXPECT</span>
+        <h2 class="left">Simple Intake.<br/>Secure Upload.<br/>Zero Guesswork.</h2>
+        <p class="lead">Complete the quick intake form, upload your documents securely, and our team reviews everything before your consultation.</p>
+        <p>No missing paperwork, no scrambling the night before, no unanswered questions. Just a calm path from intake to filing.</p>
+        <ul class="feature-list">
+          <li>Secure document upload portal</li>
+          <li>All filing statuses &amp; dependents supported</li>
+          <li>Business returns, self-employed, &amp; W-2s</li>
+          <li>Review before you file</li>
+          <li>Prior-year returns &amp; amendments welcome</li>
+        </ul>
+      </div>
+
+      <form class="intake-form" onsubmit="event.preventDefault(); alert('Form will connect to your GHL \'New Tax Prep Lead Form\' on publish.');">
+        <h3 class="form-title">Start Your Tax Prep</h3>
+        <p class="form-sub">Takes about 2 minutes.</p>
+
+        <div class="field-row">
+          <div class="field"><label for="firstName">First Name *</label><input id="firstName" type="text" required /></div>
+          <div class="field"><label for="lastName">Last Name *</label><input id="lastName" type="text" required /></div>
+        </div>
+        <div class="field"><label for="tpEmail">Email *</label><input id="tpEmail" type="email" required /></div>
+        <div class="field"><label for="tpPhone">Phone *</label><input id="tpPhone" type="tel" required /></div>
+        <div class="field-row">
+          <div class="field">
+            <label for="filingStatus">Filing Status *</label>
+            <select id="filingStatus" required>
+              <option value="">Choose...</option>
+              <option>Single</option><option>Married Filing Jointly</option>
+              <option>Married Filing Separately</option><option>Head of Household</option>
+              <option>Qualifying Widow(er)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="dependents">Dependents</label>
+            <select id="dependents">
+              <option>0</option><option>1</option><option>2</option>
+              <option>3</option><option>4</option><option>5+</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="returnType">Return Type *</label>
+          <select id="returnType" required>
+            <option value="">Choose...</option>
+            <option>Personal (W-2)</option><option>Self-Employed / 1099</option>
+            <option>Small Business</option><option>Multiple States</option>
+            <option>Prior-Year / Amendment</option><option>Not Sure</option>
+          </select>
+        </div>
+        <div class="field"><label for="notes">Anything we should know?</label><textarea id="notes" rows="3" placeholder="Prior-year issues, IRS letters, etc."></textarea></div>
+        <div class="field consent"><label><input type="checkbox" required /> I consent to be contacted by Gray Financial Solutions.</label></div>
+        <button type="submit" class="btn">Start Tax Prep</button>
+        <p class="form-footnote">After submitting, you'll receive a secure link to upload your documents.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-logo"><img src="Gray_financial_logo.png" alt="Gray Financial Solutions" style="height:90px; width:auto; display:block; margin:0 auto;" /></div>
+    <div class="info">
+      Monday – Friday: 10:00 AM – 5:00 PM<br/>
+      <a href="mailto:info@grayfinancialsolutions.org">info@grayfinancialsolutions.org</a><br/>
+      <a href="tel:7088821478">708-882-1478</a>
+    </div>
+    <div class="footer-bottom">2026 Gray Financial Solutions. All Rights Reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
